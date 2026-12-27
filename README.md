@@ -20,7 +20,7 @@ This project analyzes **3,900 purchases** across multiple product categories to 
 
 ## 📊 Dashboard
 
-![Customer Behavior Dashboard](images/dashboard.png)
+![Customer Behavior Dashboard](dashboard.png)
 
 | 👥 Customers | 💰 Revenue | 🧾 Average Spend | ⭐ Average Rating |
 |:---:|:---:|:---:|:---:|
